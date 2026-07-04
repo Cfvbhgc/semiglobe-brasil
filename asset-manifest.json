@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/semiglobe-brasil/static/css/main.8896e073.css",
+    "main.js": "/semiglobe-brasil/static/js/main.7f952f0e.js",
+    "index.html": "/semiglobe-brasil/index.html",
+    "main.8896e073.css.map": "/semiglobe-brasil/static/css/main.8896e073.css.map",
+    "main.7f952f0e.js.map": "/semiglobe-brasil/static/js/main.7f952f0e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8896e073.css",
+    "static/js/main.7f952f0e.js"
+  ]
+}
