@@ -11,11 +11,11 @@ interface ProductsProps {
 
 // Product images mapped to each card
 const productImages = [
-  '/images/coffee-beans-1.jpg',
-  '/images/coffee-beans-2.jpg',
-  '/images/plantation.jpg',
-  '/images/luxury-1.jpg',
-  '/images/packaging.jpg',
+  'images/coffee-beans-1.jpg',
+  'images/coffee-beans-2.jpg',
+  'images/plantation.jpg',
+  'images/luxury-1.jpg',
+  'images/packaging.jpg',
 ];
 
 // Horizontal scroll on desktop, vertical stack on mobile

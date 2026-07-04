@@ -60,7 +60,7 @@ const About: React.FC<AboutProps> = ({ lang }) => {
         </div>
         <div className="about__col about__col--visual">
           <div className="about__image">
-            <img src="/images/coffee-beans-1.jpg" alt="Coffee beans" loading="lazy" />
+            <img src="images/coffee-beans-1.jpg" alt="Coffee beans" loading="lazy" />
           </div>
           <blockquote className="about__quote">
             <p>&ldquo;{t.quote}&rdquo;</p>

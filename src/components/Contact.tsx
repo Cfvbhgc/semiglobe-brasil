@@ -56,7 +56,7 @@ function Contact({ lang }: ContactProps) {
             ))}
           </div>
           <div className="contact__image">
-            <img src="/images/luxury-2.jpg" alt="Semiglobe" loading="lazy" />
+            <img src="images/luxury-2.jpg" alt="Semiglobe" loading="lazy" />
           </div>
         </div>
         <div className="contact__right">
